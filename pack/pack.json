@@ -1,0 +1,53 @@
+{
+	"id": "world-countries",
+	"name": "World Map by Countries",
+	"title": "World Map by Countries",
+	"description": "Interactive, clickable world map of 204 countries. Colors, links and tooltips per country, with a visual editor, Gutenberg block and shortcode.",
+	"areaNoun": "country",
+	"areaNounPlural": "countries",
+	"minEngine": "1.2.6",
+	"product": "world-countries-map",
+	"prefix": "wpmp-world-countries-map",
+	"channels": [
+		"site",
+		"premium",
+		"wporg"
+	],
+	"slugs": {
+		"site": "interactive-world-map-by-countries",
+		"premium": "world-countries-map",
+		"wporg": "basic-interactive-world-map"
+	},
+	"names": {
+		"site": "Interactive World Map by Countries",
+		"premium": "World Map by Countries Premium",
+		"wporg": "Interactive World Map by Countries"
+	},
+	"demoUrl": "https://www.wpmapplugins.com/interactive-world-map-by-countries-wordpress-plugin.html",
+	"premiumUrl": "https://www.wpmapplugins.com/interactive-world-map-by-countries-wordpress-plugin.html",
+	"creditUrl": "https://www.wpmapplugins.com/interactive-world-map-by-countries-wordpress-plugin.html",
+	"tags": [
+		"map",
+		"world map",
+		"countries",
+		"interactive map",
+		"clickable map"
+	],
+	"defaults": {
+		"fill": "#E0F3FF",
+		"hover": "#8FBEE8",
+		"border": "#6B8B9E",
+		"label": "#335577",
+		"labelHover": "#113E6B",
+		"lakes": "#66CCFF",
+		"inactive": "#EEEEEE"
+	},
+	"changelog": [
+		{
+			"version": "3.1.3",
+			"all": [
+				"Shared engine 1.2.6 refresh and final map artwork; generated leader lines disabled."
+			]
+		}
+	]
+}
